@@ -1,0 +1,28 @@
+{
+  "name": "steel-time-production",
+  "version": "1.0.0",
+  "description": "Steel:Time Welding Management System - Production",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "health": "curl -f http://localhost:5000/health || exit 1"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "helmet": "^8.1.0",
+    "express-rate-limit": "^7.5.1",
+    "express-session": "^1.18.1",
+    "connect-pg-simple": "^10.0.0",
+    "@neondatabase/serverless": "^0.10.4",
+    "bcrypt": "^6.0.0",
+    "multer": "^2.0.1",
+    "csv-parser": "^3.2.0",
+    "drizzle-orm": "^0.39.1",
+    "jspdf": "^3.0.1",
+    "xlsx": "^0.18.5",
+    "zod": "^3.24.2"
+  }
+}
